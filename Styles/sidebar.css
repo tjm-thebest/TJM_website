@@ -1,0 +1,53 @@
+.sidebar {background-color: rgb(255, 255, 255);
+position: fixed;
+top: 57px;
+bottom: 0;
+left: 0;
+width: 72px;
+display: flex;
+flex-direction: column;}
+
+.sidebar-stuff {height: 80px;
+cursor: pointer;}
+
+.sidebar-stuff:hover {background-color: rgb(236, 236, 236);}
+
+.sidebar-stuff img {
+margin-left: 15px;
+border: none;
+width: 30px;
+margin-top: 20px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin-bottom: 4px;}
+
+.but {margin-left: 15px;
+border: none;
+margin-top: 20px;
+margin-bottom: 4px;}
+
+.sidebar-stuff div {display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-size: 10px;
+cursor: pointer;
+}
+
+.home {padding-right: 10px;}
+
+
+.explore {padding-right: 10px;}
+
+.org {padding-right: 10px;}
+
+.yt-msc {padding-right: 1px;}
+
+.sub {padding-right: 1px;}
+
+.lib {padding-right: 10px;}
+
+
+
